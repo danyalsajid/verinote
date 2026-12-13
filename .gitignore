@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.*
+keys/
+data/raw/
+eval/results/*.tmp
+.DS_Store
+*.log
