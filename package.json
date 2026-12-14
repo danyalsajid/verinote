@@ -9,7 +9,7 @@
   },
   "scripts": {
     "build": "tsc -p tsconfig.json",
-    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p frontend --noEmit",
     "test": "vitest run",
     "lint": "eslint .",
     "ingest": "tsx src/ingest.ts",
@@ -18,21 +18,34 @@
     "eval": "tsx eval/evaluate.ts",
     "note": "tsx src/generate-note.ts",
     "check": "tsx src/check-note.ts",
-    "calibrate": "tsx eval/calibrate-checker.ts"
+    "calibrate": "tsx eval/calibrate-checker.ts",
+    "serve": "tsx src/server.ts",
+    "dev:web": "vite --config frontend/vite.config.ts",
+    "build:web": "vite build --config frontend/vite.config.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
+    "@types/express": "^5.0.6",
     "@types/node": "^24.19.5",
     "@types/pg": "^8.23.1",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/supertest": "^7.2.1",
+    "@vitejs/plugin-react": "^6.3.1",
     "eslint": "^10.17.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "supertest": "^7.3.2",
     "tsx": "^4.23.16",
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.75.0",
+    "vite": "^8.4.3",
     "vitest": "^5.1.2"
   },
   "dependencies": {
     "@google/genai": "^3.9.0",
     "@huggingface/transformers": "^4.3.2",
+    "express": "^5.3.0",
     "pg": "^8.23.1",
     "pgvector": "^0.3.1"
   }

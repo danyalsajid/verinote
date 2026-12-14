@@ -1,0 +1,55 @@
+{
+  "latest": {
+    "action": "approve",
+    "at": "2026-12-14T21:54:41.220Z"
+  },
+  "history": [
+    {
+      "action": "reject",
+      "at": "2026-12-14T21:53:05.279Z"
+    },
+    {
+      "action": "reject",
+      "at": "2026-12-14T21:53:07.023Z"
+    },
+    {
+      "action": "approve",
+      "at": "2026-12-14T21:53:33.210Z",
+      "comment": "comment"
+    },
+    {
+      "action": "approve",
+      "at": "2026-12-14T21:53:40.711Z",
+      "comment": "optional commentor"
+    },
+    {
+      "action": "reject",
+      "at": "2026-12-14T21:54:21.434Z"
+    },
+    {
+      "action": "reject",
+      "at": "2026-12-14T21:54:21.704Z"
+    },
+    {
+      "action": "reject",
+      "at": "2026-12-14T21:54:21.972Z"
+    },
+    {
+      "action": "approve",
+      "at": "2026-12-14T21:54:39.480Z",
+      "comment": "approve"
+    },
+    {
+      "action": "approve",
+      "at": "2026-12-14T21:54:40.323Z"
+    },
+    {
+      "action": "approve",
+      "at": "2026-12-14T21:54:40.758Z"
+    },
+    {
+      "action": "approve",
+      "at": "2026-12-14T21:54:41.220Z"
+    }
+  ]
+}
