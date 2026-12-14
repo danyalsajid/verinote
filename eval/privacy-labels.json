@@ -1,0 +1,66 @@
+{
+  "_readme": "Hand-labelled identifiers planted in data/raw. must_redact: must NOT appear in data/safe. must_keep: clinical phrases that MUST survive pseudonymisation.",
+  "consults": {
+    "consult-001": {
+      "must_redact": [
+        { "type": "PERSON", "value": "Margaret Ellison" },
+        { "type": "DATE_OF_BIRTH", "value": "twelfth of March 1958" },
+        { "type": "NHS_NUMBER", "value": "943 476 5919" },
+        { "type": "PHONE", "value": "07700 900123" },
+        { "type": "ADDRESS", "value": "14 Fernhill Road" },
+        { "type": "LOCATION", "value": "Leeds" },
+        { "type": "POSTCODE", "value": "LS6 3QT" },
+        { "type": "RELATIVE", "value": "Graham" }
+      ],
+      "must_keep": ["160 over 95", "twice a week", "Penicillin", "at 62", "158 over 94", "amlodipine 5 milligrams", "28 days", "four weeks"]
+    },
+    "consult-002": {
+      "must_redact": [
+        { "type": "PERSON", "value": "Margaret Ellison" },
+        { "type": "DATE_OF_BIRTH", "value": "12/03/1958" }
+      ],
+      "must_keep": ["ten days", "138 over 84", "two weeks", "5 milligrams", "56 days"]
+    },
+    "consult-003": {
+      "must_redact": [
+        { "type": "PERSON", "value": "Margaret Ellison" },
+        { "type": "DATE_OF_BIRTH", "value": "12th March 1958" },
+        { "type": "ADDRESS", "value": "14 Fernhill Road" }
+      ],
+      "must_keep": ["six days", "38.2", "on Sunday", "doxycycline 100 milligrams", "5 days", "30 minutes", "3 days", "111"]
+    },
+    "consult-004": {
+      "must_redact": [
+        { "type": "PERSON", "value": "David Okafor" },
+        { "type": "DATE_OF_BIRTH", "value": "4th of July 1979" },
+        { "type": "NHS_NUMBER", "value": "485 777 3456" },
+        { "type": "PHONE", "value": "07700 900456" },
+        { "type": "ADDRESS", "value": "27 Kingsley Avenue" },
+        { "type": "LOCATION", "value": "Manchester" },
+        { "type": "POSTCODE", "value": "M14 6PL" },
+        { "type": "RELATIVE", "value": "Chioma" }
+      ],
+      "must_keep": ["three weeks", "half marathon", "5 miles", "naproxen 500 milligrams", "7 days", "omeprazole 20 milligrams", "two weeks"]
+    },
+    "consult-005": {
+      "must_redact": [
+        { "type": "PERSON", "value": "David Okafor" },
+        { "type": "DATE_OF_BIRTH", "value": "04/07/1979" }
+      ],
+      "must_keep": ["2 out of 10", "day four", "five days", "2 miles", "10 percent", "paracetamol"]
+    },
+    "consult-006": {
+      "must_redact": [
+        { "type": "PERSON", "value": "Priya Shah" },
+        { "type": "DATE_OF_BIRTH", "value": "30th November 1994" },
+        { "type": "NHS_NUMBER", "value": "612 345 6782" },
+        { "type": "PHONE", "value": "07700 900789" },
+        { "type": "ADDRESS", "value": "Flat 3, 8 Rowan Street" },
+        { "type": "LOCATION", "value": "Bristol" },
+        { "type": "POSTCODE", "value": "BS5 9JD" },
+        { "type": "RELATIVE", "value": "Anjali" }
+      ],
+      "must_keep": ["two days", "last week", "trimethoprim", "nitrofurantoin 100 milligrams", "3 days", "last month"]
+    }
+  }
+}

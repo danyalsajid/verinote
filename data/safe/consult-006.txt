@@ -1,0 +1,27 @@
+PATIENT_ID: P003
+PATIENT_NAME: [PERSON_1]
+DATE: 2026-04-22
+TYPE: face-to-face
+---
+DOCTOR: Good afternoon. Can you tell me your full name and date of birth?
+PATIENT: [PERSON_1], [DATE_OF_BIRTH_1].
+DOCTOR: And your NHS number?
+PATIENT: [NHS_NUMBER_1].
+DOCTOR: What's the best contact number, and your address?
+PATIENT: [PHONE_1], and I live at [ADDRESS_1], [LOCATION_1], [POSTCODE_1].
+DOCTOR: Thanks. What's the problem today?
+PATIENT: I've had burning when I pass urine for two days, and I'm going much more often.
+DOCTOR: Any fever, back pain, or blood in your urine?
+PATIENT: No fever or back pain. I'm not sure about blood.
+DOCTOR: Is there any chance you could be pregnant?
+PATIENT: No, I had a negative test last week.
+DOCTOR: Any allergies?
+PATIENT: Yes, trimethoprim. I came out in hives last time.
+DOCTOR: Thank you. The urine dip shows leucocytes and nitrites, which fits a urine infection.
+PATIENT: Okay.
+DOCTOR: I'll prescribe nitrofurantoin 100 milligrams modified release, twice a day for 3 days.
+PATIENT: Anything else I should do?
+DOCTOR: Drink plenty of fluids. If you develop fever or back pain, contact us the same day.
+PATIENT: Thanks. My sister [PERSON_2] had the same thing last month.
+DOCTOR: It's very common. I'll send your urine sample to the lab as well.
+PATIENT: Thank you.

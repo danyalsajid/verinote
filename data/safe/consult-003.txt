@@ -1,0 +1,23 @@
+PATIENT_ID: P001
+PATIENT_NAME: [PERSON_1]
+DATE: 2026-05-20
+TYPE: telephone
+---
+DOCTOR: Hello, this is the surgery calling. Before we start, can you confirm your full name?
+PATIENT: [PERSON_1].
+DOCTOR: And your date of birth and the first line of your address?
+PATIENT: [DATE_OF_BIRTH_3], [ADDRESS_1].
+DOCTOR: Thank you. What's been happening?
+PATIENT: I've had a cough for about six days, bringing up green phlegm.
+DOCTOR: Any fever or shortness of breath?
+PATIENT: I had a temperature of 38.2 on Sunday. I'm a bit breathless on the stairs.
+DOCTOR: Any chest pain or coughing up blood?
+PATIENT: No, nothing like that.
+DOCTOR: As this is a phone call I can't examine your chest today.
+PATIENT: I understand.
+DOCTOR: You're allergic to penicillin, so I'll avoid amoxicillin. I'll prescribe doxycycline 100 milligrams, two on the first day then one a day, for 5 days in total.
+PATIENT: Is that safe with my blood pressure tablet?
+DOCTOR: Yes, it's fine with amlodipine. Take it with water and stay upright for 30 minutes afterwards.
+PATIENT: Okay.
+DOCTOR: If you get more breathless, have chest pain, or aren't improving in 3 days, call back or ring 111.
+PATIENT: I will. Thank you.
