@@ -11,10 +11,10 @@ services:
     volumes:
       # Postgres 18 images expect the volume at /var/lib/postgresql (not .../data)
       - pgdata:/var/lib/postgresql
-    # No "ports:" on purpose: the database is not reachable from outside Docker.
-    # When host scripts need it (indexing phase), uncomment, bound to this Mac only:
-    # ports:
-    #   - "127.0.0.1:5432:5432"
+    # Published to THIS Mac only (127.0.0.1), because indexing and evaluation run
+    # on the host. Port 5433 avoids clashing with any other local Postgres on 5432.
+    ports:
+      - "127.0.0.1:5433:5432"
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U verinote -d verinote"]
       interval: 5s
@@ -26,6 +26,6 @@ services:
     profiles: ["tools"] # not started by default (memory)
     ports:
       - "127.0.0.1:5002:3000" # Mac port 5002 -> container port 3000
-    
+
 volumes:
   pgdata:

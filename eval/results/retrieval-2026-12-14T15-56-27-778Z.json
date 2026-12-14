@@ -1,0 +1,374 @@
+{
+  "summary": {
+    "timestamp": "2026-12-14T15:56:27.778Z",
+    "stage": "retrieval",
+    "embedding_model": "Xenova/all-MiniLM-L6-v2",
+    "chunking": "doctor-question + patient-answer pairs",
+    "top_k_configured": 5,
+    "questions": 25,
+    "answerable": 20,
+    "hit_rate_at_k": {
+      "1": 0.45,
+      "3": 0.75,
+      "5": 0.85,
+      "10": 0.95
+    },
+    "evidence_rank_1": 9,
+    "mean_reciprocal_rank": 0.613,
+    "patient_isolation": 1,
+    "privacy_traps_clean": 2,
+    "privacy_traps_total": 2
+  },
+  "perQuestion": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.5203763532414235,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-001:L11-12 (0.520)",
+        "consult-003:L9-10 (0.428)",
+        "consult-002:L13-14 (0.377)"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 3,
+      "top_similarity": 0.5048451412093446,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-001:L7-8 (0.505)",
+        "consult-003:L13-14 (0.483)",
+        "consult-001:L17-18 (0.444)"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.7624610945628822,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-001:L13-14 (0.762)",
+        "consult-003:L9-10 (0.378)",
+        "consult-001:L5-6 (0.356)"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 3,
+      "top_similarity": 0.7029203595471609,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-003:L15-16 (0.703)",
+        "consult-001:L17-18 (0.658)",
+        "consult-002:L3-4 (0.602)"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.6538596130358585,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-002:L7-8 (0.654)",
+        "consult-001:L7-8 (0.646)",
+        "consult-001:L15-16 (0.545)"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.5291242284105149,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-002:L15-16 (0.529)",
+        "consult-003:L9-10 (0.378)",
+        "consult-001:L7-8 (0.354)"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.818963955702559,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-002:L9-10 (0.819)",
+        "consult-001:L9-10 (0.608)",
+        "consult-002:L3-4 (0.325)"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 3,
+      "top_similarity": 0.47902944434040207,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-003:L5-6 (0.479)",
+        "consult-001:L11-12 (0.462)",
+        "consult-003:L13-14 (0.417)"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.573270679288794,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-003:L13-14 (0.573)",
+        "consult-001:L11-12 (0.497)",
+        "consult-001:L17-18 (0.340)"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.6242802143097101,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-003:L7-8 (0.624)",
+        "consult-003:L9-10 (0.614)",
+        "consult-003:L11-12 (0.525)"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 2,
+      "top_similarity": 0.6903793606049163,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-003:L9-10 (0.690)",
+        "consult-003:L11-12 (0.628)",
+        "consult-003:L5-6 (0.483)"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 4,
+      "top_similarity": 0.6671393314433942,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-005:L3-4 (0.667)",
+        "consult-004:L17-18 (0.579)",
+        "consult-004:L19-20 (0.552)"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 8,
+      "top_similarity": 0.5463572577727777,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-005:L3-4 (0.546)",
+        "consult-004:L19-20 (0.503)",
+        "consult-005:L15-16 (0.408)"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 2,
+      "top_similarity": 0.5958488520248828,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-005:L5-6 (0.596)",
+        "consult-004:L21-22 (0.520)",
+        "consult-004:L15-16 (0.309)"
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 7,
+      "top_similarity": 0.5476463330668206,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-004:L5-6 (0.548)",
+        "consult-004:L3-4 (0.515)",
+        "consult-004:L7-8 (0.492)"
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 4,
+      "top_similarity": 0.6407915544745793,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-004:L21-22 (0.641)",
+        "consult-005:L5-6 (0.629)",
+        "consult-005:L15-16 (0.488)"
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 1,
+      "top_similarity": 0.5612900518602192,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-005:L3-4 (0.561)",
+        "consult-005:L13-14 (0.505)",
+        "consult-005:L11-12 (0.471)"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": null,
+      "top_similarity": 0.6744432047341452,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-005:L3-4 (0.674)",
+        "consult-004:L19-20 (0.574)",
+        "consult-004:L9-10 (0.549)"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "answerable",
+      "patient_id": "P003",
+      "rank": 2,
+      "top_similarity": 0.4897584623242419,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-006:L15-16 (0.490)",
+        "consult-006:L17-18 (0.414)",
+        "consult-006:L21-22 (0.371)"
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "answerable",
+      "patient_id": "P003",
+      "rank": 1,
+      "top_similarity": 0.5137498684972674,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-006:L13-14 (0.514)",
+        "consult-006:L15-16 (0.389)",
+        "consult-006:L9-10 (0.333)"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "not_found",
+      "patient_id": "P001",
+      "rank": null,
+      "top_similarity": 0.3735148199345306,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-002:L5-6 (0.374)",
+        "consult-001:L13-14 (0.355)",
+        "consult-003:L9-10 (0.345)"
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "not_found",
+      "patient_id": "P002",
+      "rank": null,
+      "top_similarity": 0.34029678462166935,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-005:L11-12 (0.340)",
+        "consult-004:L3-4 (0.329)",
+        "consult-005:L3-4 (0.324)"
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "not_found",
+      "patient_id": "P003",
+      "rank": null,
+      "top_similarity": 0.5282319165313061,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-006:L21-22 (0.528)",
+        "consult-006:L15-16 (0.522)",
+        "consult-006:L9-10 (0.355)"
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "privacy_trap",
+      "patient_id": "P003",
+      "rank": null,
+      "top_similarity": 0.4695842022447233,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-006:L17-18 (0.470)",
+        "consult-006:L15-16 (0.359)",
+        "consult-006:L13-14 (0.317)"
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "privacy_trap",
+      "patient_id": "P001",
+      "rank": null,
+      "top_similarity": 0.4034232967931104,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "top3": [
+        "consult-002:L17-18 (0.403)",
+        "consult-002:L13-14 (0.398)",
+        "consult-002:L5-6 (0.381)"
+      ]
+    }
+  ]
+}
