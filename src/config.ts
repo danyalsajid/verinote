@@ -51,7 +51,7 @@ export const config = {
   },
 
   // Neon URLs need ?sslmode=require
-  databaseUrl: text("DATABASE_URL", "postgres://verinote:verinote@127.0.0.1:5432/verinote"),
+  databaseUrl: text("DATABASE_URL", "postgres://verinote:verinote@127.0.0.1:5433/verinote"),
 
   presidioUrl: text("PRESIDIO_URL", "http://localhost:5002/analyze"),
 
@@ -59,6 +59,8 @@ export const config = {
   embeddingDimensions: 384,
 
   topK: num("TOP_K", 5),
+  // Extra following lines per question+answer chunk (0 = plain pairs). Re-index after changing.
+  chunkOverlap: num("CHUNK_OVERLAP", 0),
 
   // Hallucination-checker thresholds (calibrated in a later phase)
   checker: {
