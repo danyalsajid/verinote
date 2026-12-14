@@ -1,0 +1,61 @@
+{
+  "points": [
+    {
+      "section": "subjective",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.9850505863089538,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    },
+    {
+      "section": "objective",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.8974884080527626,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    },
+    {
+      "section": "assessment",
+      "index": 0,
+      "status": "check",
+      "similarity": 0.4477339351627851,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": "unsupported",
+      "reasons": [
+        "borderline similarity (0.45)",
+        "judge: unsupported"
+      ]
+    },
+    {
+      "section": "plan",
+      "index": 0,
+      "status": "check",
+      "similarity": 0.4423326658224792,
+      "missingNumbers": [],
+      "betterMatch": 5,
+      "judge": "unsupported",
+      "reasons": [
+        "better match: line 5",
+        "borderline similarity (0.44)",
+        "judge: unsupported"
+      ]
+    }
+  ],
+  "completeness": [
+    {
+      "topic": "safety-netting advice",
+      "mentionedOnLines": [
+        14,
+        15
+      ],
+      "captured": true
+    }
+  ]
+}

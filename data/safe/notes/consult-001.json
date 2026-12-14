@@ -1,0 +1,32 @@
+{
+  "consult_id": "consult-001",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "note": {
+    "subjective": [
+      {
+        "text": "Sore throat for four days; feels hot.",
+        "lines": [
+          4
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Temperature 37.9. Tonsils red, no pus.",
+        "lines": [
+          5
+        ]
+      }
+    ],
+    "assessment": [],
+    "plan": [
+      {
+        "text": "No antibiotics. Paracetamol.",
+        "lines": [
+          7
+        ]
+      }
+    ]
+  }
+}

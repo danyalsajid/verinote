@@ -1,0 +1,54 @@
+{
+  "points": [
+    {
+      "section": "subjective",
+      "index": 0,
+      "status": "unsupported",
+      "similarity": 0.021948910203512854,
+      "missingNumbers": [],
+      "betterMatch": 10,
+      "judge": null,
+      "reasons": [
+        "better match: line 10",
+        "low similarity to cited lines (0.02)"
+      ]
+    },
+    {
+      "section": "objective",
+      "index": 0,
+      "status": "unsupported",
+      "similarity": -0.03404423488301749,
+      "missingNumbers": [
+        "37.9"
+      ],
+      "betterMatch": 11,
+      "judge": null,
+      "reasons": [
+        "better match: line 11",
+        "number(s) not in cited lines: 37.9"
+      ]
+    },
+    {
+      "section": "plan",
+      "index": 0,
+      "status": "unsupported",
+      "similarity": 0.20397821881939332,
+      "missingNumbers": [],
+      "betterMatch": 12,
+      "judge": null,
+      "reasons": [
+        "better match: line 12",
+        "low similarity to cited lines (0.20)"
+      ]
+    }
+  ],
+  "completeness": [
+    {
+      "topic": "allergies",
+      "mentionedOnLines": [
+        11
+      ],
+      "captured": false
+    }
+  ]
+}

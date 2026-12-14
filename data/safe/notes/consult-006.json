@@ -1,0 +1,39 @@
+{
+  "consult_id": "consult-006",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "note": {
+    "subjective": [
+      {
+        "text": "Burning when passing urine for two days; frequent urination.",
+        "lines": [
+          8
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Urine dip shows leucocytes and nitrites.",
+        "lines": [
+          15
+        ]
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Clinician's impression: likely urinary tract infection.",
+        "lines": [
+          15
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Nitrofurantoin 100mg modified release, twice a day for 3 days.",
+        "lines": [
+          17
+        ]
+      }
+    ]
+  }
+}

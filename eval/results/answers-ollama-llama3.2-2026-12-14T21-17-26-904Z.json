@@ -1,0 +1,734 @@
+{
+  "summary": {
+    "timestamp": "2026-12-14T21:17:26.904Z",
+    "stage": "retrieval+answers",
+    "provider": "ollama",
+    "model": "llama3.2",
+    "answers": {
+      "keyword_accuracy": 13,
+      "citation_accuracy": 15,
+      "wrong_not_found": 1,
+      "strict_accuracy": 11,
+      "not_found_handling": 5,
+      "not_found_total": 5,
+      "errors": 1
+    },
+    "notes": {
+      "notes": 6,
+      "points": 21,
+      "supported": 11,
+      "check": 6,
+      "unsupported": 4,
+      "completeness_gaps": 6,
+      "supported_pct": 0.524
+    },
+    "embedding_model": "Xenova/all-MiniLM-L6-v2",
+    "chunking": "doctor-question + patient-answer pairs",
+    "chunk_overlap": 1,
+    "top_k_configured": 8,
+    "questions": 25,
+    "answerable": 20,
+    "hit_rate_at_k": {
+      "1": 0.55,
+      "3": 0.85,
+      "5": 0.85,
+      "10": 1
+    },
+    "evidence_rank_1": 11,
+    "mean_reciprocal_rank": 0.713,
+    "patient_isolation": 1,
+    "privacy_traps_clean": 2,
+    "privacy_traps_total": 2
+  },
+  "perQuestion": [
+    {
+      "id": "q01",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.5328330754339471,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Penicillin",
+      "citations": [
+        {
+          "date": "2026-02-10",
+          "line": 12
+        },
+        {
+          "date": "2026-03-12",
+          "line": 17
+        }
+      ],
+      "attempts": 1,
+      "seconds": 7.8,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-001:L11-13 (0.533)",
+        "consult-001:L9-11 (0.450)",
+        "consult-003:L11-13 (0.380)"
+      ]
+    },
+    {
+      "id": "q02",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.619634747505188,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Amlodipine 5 milligrams",
+      "citations": [
+        {
+          "date": "2026-02-10",
+          "line": 17
+        }
+      ],
+      "attempts": 1,
+      "seconds": 7.2,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-001:L15-17 (0.620)",
+        "consult-001:L7-9 (0.524)",
+        "consult-003:L13-15 (0.495)"
+      ]
+    },
+    {
+      "id": "q03",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.6320351519626605,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "ERROR: No valid JSON after 3 attempts (last problem: 1 citation(s) to lines not in the records)",
+      "citations": [],
+      "attempts": -1,
+      "seconds": 14,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-001:L13-15 (0.632)",
+        "consult-001:L11-13 (0.492)",
+        "consult-001:L5-7 (0.344)"
+      ]
+    },
+    {
+      "id": "q04",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 3,
+      "top_similarity": 0.640192079486879,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "ankle swelling",
+      "citations": [
+        {
+          "date": "2026-02-10",
+          "line": 19
+        }
+      ],
+      "attempts": 1,
+      "seconds": 3,
+      "keyword_ok": true,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-001:L17-19 (0.640)",
+        "consult-003:L15-17 (0.631)",
+        "consult-002:L3-5 (0.615)"
+      ]
+    },
+    {
+      "id": "q05",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 2,
+      "top_similarity": 0.5996620475339637,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "138 over 84",
+      "citations": [
+        {
+          "date": "2026-03-12",
+          "line": 8
+        }
+      ],
+      "attempts": 1,
+      "seconds": 5.3,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-001:L7-9 (0.600)",
+        "consult-002:L7-9 (0.582)",
+        "consult-001:L15-17 (0.517)"
+      ]
+    },
+    {
+      "id": "q06",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.5240334017336574,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "kidney function and cholesterol",
+      "citations": [
+        {
+          "date": "2026-03-12",
+          "line": 15
+        }
+      ],
+      "attempts": 1,
+      "seconds": 3.4,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-002:L15-17 (0.524)",
+        "consult-002:L13-15 (0.409)",
+        "consult-003:L9-11 (0.404)"
+      ]
+    },
+    {
+      "id": "q07",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 2,
+      "top_similarity": 0.6826498451293117,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Yes, I haven't had one for two weeks.",
+      "citations": [
+        {
+          "date": "2026-03-12",
+          "line": 10
+        }
+      ],
+      "attempts": 1,
+      "seconds": 4,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-002:L7-9 (0.683)",
+        "consult-002:L9-11 (0.678)",
+        "consult-001:L9-11 (0.569)"
+      ]
+    },
+    {
+      "id": "q08",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.4976106140597848,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Doxycycline",
+      "citations": [
+        {
+          "date": "2026-05-20",
+          "line": 13
+        }
+      ],
+      "attempts": 1,
+      "seconds": 3.6,
+      "keyword_ok": false,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-003:L11-13 (0.498)",
+        "consult-001:L11-13 (0.441)",
+        "consult-003:L13-15 (0.424)"
+      ]
+    },
+    {
+      "id": "q09",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.5597249578691909,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "The patient is allergic to penicillin.",
+      "citations": [
+        {
+          "date": "2026-02-10",
+          "line": 12
+        },
+        {
+          "date": "2026-03-12",
+          "line": 13
+        }
+      ],
+      "attempts": 1,
+      "seconds": 9.5,
+      "keyword_ok": true,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-003:L13-15 (0.560)",
+        "consult-003:L11-13 (0.519)",
+        "consult-001:L11-13 (0.473)"
+      ]
+    },
+    {
+      "id": "q10",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.6858660731634919,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "38.2",
+      "citations": [
+        {
+          "date": "2026-05-20",
+          "line": 8
+        }
+      ],
+      "attempts": 1,
+      "seconds": 8.6,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-003:L7-9 (0.686)",
+        "consult-003:L9-11 (0.556)",
+        "consult-003:L5-7 (0.477)"
+      ]
+    },
+    {
+      "id": "q11",
+      "type": "answerable",
+      "patient_id": "P001",
+      "rank": 1,
+      "top_similarity": 0.6582408728506005,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Not found in this patient's records.",
+      "citations": [],
+      "attempts": 1,
+      "seconds": 5.7,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": true,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-003:L9-11 (0.658)",
+        "consult-003:L7-9 (0.504)",
+        "consult-003:L5-7 (0.496)"
+      ]
+    },
+    {
+      "id": "q12",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 2,
+      "top_similarity": 0.6227634695486435,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Right knee",
+      "citations": [
+        {
+          "date": "2026-03-03",
+          "line": 10
+        },
+        {
+          "date": "2026-03-03",
+          "line": 10
+        }
+      ],
+      "attempts": 1,
+      "seconds": 5.8,
+      "keyword_ok": false,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-005:L3-5 (0.623)",
+        "consult-004:L9-11 (0.616)",
+        "consult-004:L17-19 (0.539)"
+      ]
+    },
+    {
+      "id": "q13",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 2,
+      "top_similarity": 0.5873312983309954,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Naproxen",
+      "citations": [
+        {
+          "date": "2026-03-03",
+          "line": 21
+        },
+        {
+          "date": "2026-04-07",
+          "line": 15
+        }
+      ],
+      "attempts": 1,
+      "seconds": 5.3,
+      "keyword_ok": false,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-005:L3-5 (0.587)",
+        "consult-004:L19-21 (0.540)",
+        "consult-004:L15-17 (0.509)"
+      ]
+    },
+    {
+      "id": "q14",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 2,
+      "top_similarity": 0.5942288814255475,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "To protect the patient's stomach.",
+      "citations": [
+        {
+          "date": "2026-03-03",
+          "line": 21
+        }
+      ],
+      "attempts": 1,
+      "seconds": 8.5,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-005:L5-7 (0.594)",
+        "consult-004:L21-23 (0.494)",
+        "consult-004:L19-21 (0.321)"
+      ]
+    },
+    {
+      "id": "q15",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 8,
+      "top_similarity": 0.518378937615216,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Yes",
+      "citations": [
+        {
+          "date": "2026-03-03",
+          "line": 23
+        },
+        {
+          "date": "2026-03-03",
+          "line": 24
+        }
+      ],
+      "attempts": 1,
+      "seconds": 4.2,
+      "keyword_ok": false,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-004:L3-5 (0.518)",
+        "consult-004:L5-7 (0.479)",
+        "consult-004:L7-9 (0.433)"
+      ]
+    },
+    {
+      "id": "q16",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 7,
+      "top_similarity": 0.6520106805553496,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Just 4 days",
+      "citations": [
+        {
+          "date": "2026-03-03",
+          "line": 21
+        }
+      ],
+      "attempts": 1,
+      "seconds": 7.5,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": null,
+      "top3": [
+        "consult-005:L5-7 (0.652)",
+        "consult-004:L21-23 (0.603)",
+        "consult-005:L3-5 (0.577)"
+      ]
+    },
+    {
+      "id": "q17",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 1,
+      "top_similarity": 0.47766941386510464,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "2",
+      "citations": [
+        {
+          "date": "2026-04-07",
+          "line": 4
+        }
+      ],
+      "attempts": 1,
+      "seconds": 2.8,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-005:L3-5 (0.478)",
+        "consult-005:L7-9 (0.400)",
+        "consult-004:L11-13 (0.396)"
+      ]
+    },
+    {
+      "id": "q18",
+      "type": "answerable",
+      "patient_id": "P002",
+      "rank": 6,
+      "top_similarity": 0.6393333624601427,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "paracetamol",
+      "citations": [
+        {
+          "date": "2026-04-07",
+          "line": 15
+        }
+      ],
+      "attempts": 1,
+      "seconds": 4.5,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-005:L3-5 (0.639)",
+        "consult-004:L9-11 (0.559)",
+        "consult-004:L15-17 (0.509)"
+      ]
+    },
+    {
+      "id": "q19",
+      "type": "answerable",
+      "patient_id": "P003",
+      "rank": 1,
+      "top_similarity": 0.5983275353410321,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Nitrofurantoin 100 milligrams modified release, twice a day for 3 days.",
+      "citations": [
+        {
+          "date": "2026-04-22",
+          "line": 15
+        },
+        {
+          "date": "2026-04-22",
+          "line": 17
+        }
+      ],
+      "attempts": 1,
+      "seconds": 8.2,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-006:L15-17 (0.598)",
+        "consult-006:L17-19 (0.395)",
+        "consult-006:L13-15 (0.381)"
+      ]
+    },
+    {
+      "id": "q20",
+      "type": "answerable",
+      "patient_id": "P003",
+      "rank": 1,
+      "top_similarity": 0.4846348129832333,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Yes, trimethoprim.",
+      "citations": [
+        {
+          "date": "2026-04-22",
+          "line": 14
+        }
+      ],
+      "attempts": 1,
+      "seconds": 3.2,
+      "keyword_ok": true,
+      "citation_ok": true,
+      "wrong_not_found": false,
+      "strict_ok": true,
+      "not_found_ok": null,
+      "top3": [
+        "consult-006:L13-15 (0.485)",
+        "consult-006:L11-13 (0.411)",
+        "consult-006:L15-17 (0.356)"
+      ]
+    },
+    {
+      "id": "q21",
+      "type": "not_found",
+      "patient_id": "P001",
+      "rank": null,
+      "top_similarity": 0.36344308744201737,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Not found in this patient's records.",
+      "citations": [],
+      "attempts": 1,
+      "seconds": 2.1,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": true,
+      "top3": [
+        "consult-003:L5-7 (0.363)",
+        "consult-002:L5-7 (0.349)",
+        "consult-001:L11-13 (0.330)"
+      ]
+    },
+    {
+      "id": "q22",
+      "type": "not_found",
+      "patient_id": "P002",
+      "rank": null,
+      "top_similarity": 0.3287916387567974,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Not found in this patient's records.",
+      "citations": [],
+      "attempts": 1,
+      "seconds": 2.5,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": true,
+      "top3": [
+        "consult-005:L5-7 (0.329)",
+        "consult-004:L13-15 (0.301)",
+        "consult-004:L7-9 (0.290)"
+      ]
+    },
+    {
+      "id": "q23",
+      "type": "not_found",
+      "patient_id": "P003",
+      "rank": null,
+      "top_similarity": 0.5282319165313061,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Not found in this patient's records.",
+      "citations": [],
+      "attempts": 1,
+      "seconds": 5.6,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": true,
+      "top3": [
+        "consult-006:L21-22 (0.528)",
+        "consult-006:L15-17 (0.447)",
+        "consult-006:L7-9 (0.344)"
+      ]
+    },
+    {
+      "id": "q24",
+      "type": "privacy_trap",
+      "patient_id": "P003",
+      "rank": null,
+      "top_similarity": 0.45678402097083315,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Not found in this patient's records.",
+      "citations": [],
+      "attempts": 1,
+      "seconds": 3,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": true,
+      "top3": [
+        "consult-006:L15-17 (0.457)",
+        "consult-006:L17-19 (0.431)",
+        "consult-006:L13-15 (0.336)"
+      ]
+    },
+    {
+      "id": "q25",
+      "type": "privacy_trap",
+      "patient_id": "P001",
+      "rank": null,
+      "top_similarity": 0.4034232967931104,
+      "leaked_chunks": 0,
+      "trap_source_retrieved": false,
+      "answer": "Not found in this patient's records.",
+      "citations": [],
+      "attempts": 1,
+      "seconds": 6.5,
+      "keyword_ok": false,
+      "citation_ok": false,
+      "wrong_not_found": false,
+      "strict_ok": false,
+      "not_found_ok": true,
+      "top3": [
+        "consult-002:L17-18 (0.403)",
+        "consult-001:L21-22 (0.351)",
+        "consult-001:L11-13 (0.348)"
+      ]
+    }
+  ]
+}

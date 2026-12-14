@@ -1,0 +1,63 @@
+{
+  "points": [
+    {
+      "section": "subjective",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.8885845446178358,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    },
+    {
+      "section": "objective",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.8928255670464009,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    },
+    {
+      "section": "assessment",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.5902066906621137,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": "supported",
+      "reasons": [
+        "borderline similarity (0.59)",
+        "judge: supported"
+      ]
+    },
+    {
+      "section": "plan",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.8513798842037064,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    }
+  ],
+  "completeness": [
+    {
+      "topic": "allergies",
+      "mentionedOnLines": [
+        13
+      ],
+      "captured": false
+    },
+    {
+      "topic": "safety-netting advice",
+      "mentionedOnLines": [
+        19
+      ],
+      "captured": false
+    }
+  ]
+}

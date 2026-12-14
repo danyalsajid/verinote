@@ -16,7 +16,9 @@
     "privacy:check": "tsx eval/privacy-check.ts",
     "index": "tsx src/index-data.ts",
     "eval": "tsx eval/evaluate.ts",
-    "note": "tsx src/generate-note.ts"
+    "note": "tsx src/generate-note.ts",
+    "check": "tsx src/check-note.ts",
+    "calibrate": "tsx eval/calibrate-checker.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

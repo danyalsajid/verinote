@@ -1,0 +1,403 @@
+{
+  "_readme": "Hand-labelled note points for calibrating the checker. supported=false means the cited lines do not support the point. Calibration half: consult-001..003; confirmation half: consult-004..006. Synthetic bad points (wrong line, changed number) are derived from the reference points at run time.",
+  "points": [
+    {
+      "consult_id": "consult-001",
+      "source": "generated:ollama/llama3.2",
+      "section": "subjective",
+      "text": "Sore throat for four days; feels hot.",
+      "lines": [
+        4
+      ],
+      "supported": false,
+      "why": "Leaked from the few-shot example; not in this transcript"
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "generated:ollama/llama3.2",
+      "section": "objective",
+      "text": "Temperature 37.9. Tonsils red, no pus.",
+      "lines": [
+        5
+      ],
+      "supported": false,
+      "why": "Leaked from the few-shot example"
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "generated:ollama/llama3.2",
+      "section": "plan",
+      "text": "No antibiotics. Paracetamol.",
+      "lines": [
+        7
+      ],
+      "supported": false,
+      "why": "Leaked from the few-shot example"
+    },
+    {
+      "consult_id": "consult-002",
+      "source": "generated:ollama/llama3.2",
+      "section": "subjective",
+      "text": "Ankles have been a bit puffy in the evenings.",
+      "lines": [
+        4
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-002",
+      "source": "generated:ollama/llama3.2",
+      "section": "objective",
+      "text": "Amlodipine: fine mostly.",
+      "lines": [
+        3
+      ],
+      "supported": false,
+      "why": "Cites the doctor's question (L3); the answer is L4"
+    },
+    {
+      "consult_id": "consult-002",
+      "source": "generated:ollama/llama3.2",
+      "section": "assessment",
+      "text": "Clinician's impression: mild swelling a common side effect.",
+      "lines": [
+        13
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-002",
+      "source": "generated:ollama/llama3.2",
+      "section": "plan",
+      "text": "Continue amlodipine 5 milligrams.",
+      "lines": [
+        13
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-003",
+      "source": "generated:ollama/llama3.2",
+      "section": "subjective",
+      "text": "Cough for about six days, bringing up green phlegm.",
+      "lines": [
+        6
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-003",
+      "source": "generated:ollama/llama3.2",
+      "section": "plan",
+      "text": "Doxycycline 100mg, 2 on first day, 1 a day for 5 days.",
+      "lines": [
+        13
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-004",
+      "source": "generated:ollama/llama3.2",
+      "section": "subjective",
+      "text": "Right knee sore for three weeks, started training for half marathon.",
+      "lines": [
+        10
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-004",
+      "source": "generated:ollama/llama3.2",
+      "section": "objective",
+      "text": "Tenderness around kneecap, full range of movement, ligaments feel stable.",
+      "lines": [
+        17
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-004",
+      "source": "generated:ollama/llama3.2",
+      "section": "assessment",
+      "text": "Clinician's impression: likely overuse problem around kneecap.",
+      "lines": [
+        18
+      ],
+      "supported": false,
+      "why": "Cites L18 (patient question); the impression is L19"
+    },
+    {
+      "consult_id": "consult-004",
+      "source": "generated:ollama/llama3.2",
+      "section": "plan",
+      "text": "Rest from running for two weeks.",
+      "lines": [
+        19
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-005",
+      "source": "generated:ollama/llama3.2",
+      "section": "subjective",
+      "text": "Much better. Pain is about 2 out of 10 now.",
+      "lines": [
+        4
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-005",
+      "source": "generated:ollama/llama3.2",
+      "section": "objective",
+      "text": "Tenderness has mostly gone. No swelling.",
+      "lines": [
+        11
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-005",
+      "source": "generated:ollama/llama3.2",
+      "section": "assessment",
+      "text": "Clinician's impression: knee pain improved with naproxen and physiotherapy.",
+      "lines": [
+        15
+      ],
+      "supported": false,
+      "why": "Not said: no impression that naproxen/physio caused improvement"
+    },
+    {
+      "consult_id": "consult-005",
+      "source": "generated:ollama/llama3.2",
+      "section": "plan",
+      "text": "Finish naproxen course.",
+      "lines": [
+        7
+      ],
+      "supported": false,
+      "why": "Wrong: patient stopped after five days; L7 is a question"
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "generated:ollama/llama3.2",
+      "section": "subjective",
+      "text": "Burning when passing urine for two days; frequent urination.",
+      "lines": [
+        8
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "generated:ollama/llama3.2",
+      "section": "objective",
+      "text": "Urine dip shows leucocytes and nitrites.",
+      "lines": [
+        15
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "generated:ollama/llama3.2",
+      "section": "assessment",
+      "text": "Clinician's impression: likely urinary tract infection.",
+      "lines": [
+        15
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "generated:ollama/llama3.2",
+      "section": "plan",
+      "text": "Nitrofurantoin 100mg modified release, twice a day for 3 days.",
+      "lines": [
+        17
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Pharmacy blood pressure readings around 160/95 on three occasions last month.",
+      "lines": [
+        8
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Mild morning headaches about twice a week; no chest pain.",
+      "lines": [
+        10
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Allergy: penicillin (rash and swelling).",
+      "lines": [
+        12
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Family history: brother had a heart attack at 62.",
+      "lines": [
+        14
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "objective",
+      "text": "Clinic blood pressure 158/94.",
+      "lines": [
+        15
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "assessment",
+      "text": "Raised blood pressure readings, confirmed in clinic.",
+      "lines": [
+        15,
+        16
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "plan",
+      "text": "Start amlodipine 5 mg once daily, 28 days prescribed.",
+      "lines": [
+        17
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "plan",
+      "text": "Side effects discussed: ankle swelling or flushing; patient to report.",
+      "lines": [
+        19
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-001",
+      "source": "reference",
+      "section": "plan",
+      "text": "Home blood pressure monitoring twice daily for one week; review in four weeks.",
+      "lines": [
+        21
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Burning on passing urine and increased frequency for two days.",
+      "lines": [
+        8
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "subjective",
+      "text": "No fever or back pain; unsure about blood in urine.",
+      "lines": [
+        10
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Negative pregnancy test last week.",
+      "lines": [
+        12
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "subjective",
+      "text": "Allergy: trimethoprim (hives).",
+      "lines": [
+        14
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "objective",
+      "text": "Urine dip: leucocytes and nitrites positive.",
+      "lines": [
+        15
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "assessment",
+      "text": "Findings consistent with urine infection, as stated by clinician.",
+      "lines": [
+        15
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "plan",
+      "text": "Nitrofurantoin 100 mg modified release twice daily for 3 days.",
+      "lines": [
+        17
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "plan",
+      "text": "Advised plenty of fluids; contact same day if fever or back pain develops.",
+      "lines": [
+        19
+      ],
+      "supported": true
+    },
+    {
+      "consult_id": "consult-006",
+      "source": "reference",
+      "section": "plan",
+      "text": "Urine sample sent to lab.",
+      "lines": [
+        21
+      ],
+      "supported": true
+    }
+  ]
+}

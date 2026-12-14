@@ -1,0 +1,39 @@
+{
+  "consult_id": "consult-002",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "note": {
+    "subjective": [
+      {
+        "text": "Ankles have been a bit puffy in the evenings.",
+        "lines": [
+          4
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Amlodipine: fine mostly.",
+        "lines": [
+          3
+        ]
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Clinician's impression: mild swelling a common side effect.",
+        "lines": [
+          13
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Continue amlodipine 5 milligrams.",
+        "lines": [
+          13
+        ]
+      }
+    ]
+  }
+}

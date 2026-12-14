@@ -6,7 +6,8 @@
 //      npm run eval -- --retrieval-only   (Postgres only)
 // Every run is saved to eval/results/ with a timestamp so runs can be compared.
 
-import { mkdir, readFile, writeFile } from "node:fs/promises";
+import { mkdir, readdir, readFile, writeFile } from "node:fs/promises";
+import { checkNote } from "../src/check-note.js";
 import { config } from "../src/config.js";
 import { closePool, type SearchHit } from "../src/db.js";
 import { answer, NOT_FOUND, retrieve, type Citation } from "../src/rag.js";
@@ -135,12 +136,29 @@ async function main(): Promise<void> {
       }
     : null;
 
+  // ---- Saved notes, through the hallucination checker ----
+  let notes = null;
+  if (withAnswers) {
+    const files = (await readdir("data/safe/notes")).filter((f) => /^consult-\d{3}\.json$/.test(f)).sort();
+    const tally = { notes: files.length, points: 0, supported: 0, check: 0, unsupported: 0, completeness_gaps: 0 };
+    for (const f of files) {
+      const id = f.replace(".json", "");
+      const t = parseTranscript(await readFile(`data/safe/${id}.txt`, "utf8"));
+      const result = await checkNote(t, JSON.parse(await readFile(`data/safe/notes/${f}`, "utf8")).note);
+      for (const p of result.points) tally[p.status]++;
+      tally.points += result.points.length;
+      tally.completeness_gaps += result.completeness.filter((c) => !c.captured).length;
+    }
+    notes = { ...tally, supported_pct: tally.points ? Number((tally.supported / tally.points).toFixed(3)) : null };
+  }
+
   const summary = {
     timestamp: new Date().toISOString(),
     stage: withAnswers ? "retrieval+answers" : "retrieval",
     provider: withAnswers ? provider : null,
     model: withAnswers ? model : null,
     answers,
+    notes,
     embedding_model: config.embeddingModel,
     chunking: "doctor-question + patient-answer pairs",
     chunk_overlap: config.chunkOverlap,
@@ -176,6 +194,13 @@ async function main(): Promise<void> {
     console.log(`  STRICT accuracy:         ${answers.strict_accuracy}/${n} (${pct(answers.strict_accuracy, n)})`);
     console.log(`  "Not found" handling:    ${answers.not_found_handling}/${answers.not_found_total}`);
     console.log(`  Errors (no valid JSON):  ${answers.errors}`);
+  }
+
+  if (notes) {
+    console.log(`\nNote checker (${notes.notes} saved notes, thresholds ${config.checker.similarityFail}-${config.checker.similarityPass})`);
+    console.log(`  Points supported ✅:      ${notes.supported}/${notes.points} (${pct(notes.supported, notes.points)})`);
+    console.log(`  Flags raised:            ⚠️ ${notes.check}  ❌ ${notes.unsupported}`);
+    console.log(`  Completeness gaps:       ${notes.completeness_gaps} (allergies / regular meds / safety-netting mentioned but not in note)`);
   }
 
   console.log("\n  Evidence rank per answerable question (- = not in top 10):");
