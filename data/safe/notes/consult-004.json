@@ -1,0 +1,39 @@
+{
+  "consult_id": "consult-004",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "note": {
+    "subjective": [
+      {
+        "text": "Right knee sore for three weeks, started training for half marathon.",
+        "lines": [
+          10
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Tenderness around kneecap, full range of movement, ligaments feel stable.",
+        "lines": [
+          17
+        ]
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Clinician's impression: likely overuse problem around kneecap.",
+        "lines": [
+          18
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Rest from running for two weeks.",
+        "lines": [
+          19
+        ]
+      }
+    ]
+  }
+}

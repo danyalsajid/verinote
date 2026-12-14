@@ -41,13 +41,14 @@ export const config = {
   cloudflare: {
     accountId: text("CLOUDFLARE_ACCOUNT_ID", ""),
     apiToken: text("CLOUDFLARE_API_TOKEN", ""), // secret: comes from env only
-    model: text("CLOUDFLARE_MODEL", "@cf/meta/llama-3.2-3b-instruct"),
+    model: text("CLOUDFLARE_MODEL", "@cf/meta/llama-3.1-8b-instruct"),
   },
 
   vertex: {
     projectId: text("VERTEX_PROJECT_ID", ""),
     location: text("VERTEX_LOCATION", "europe-west2"), // London
-    model: text("VERTEX_MODEL", "gemini-2.5-flash"),
+    // No default: gemini-2.5-flash was retired 2026-10-20. Pick a current Flash model offered in europe-west2.
+    model: text("VERTEX_MODEL", ""),
   },
 
   // Neon URLs need ?sslmode=require
@@ -58,9 +59,9 @@ export const config = {
   embeddingModel: text("EMBEDDING_MODEL", "Xenova/all-MiniLM-L6-v2"),
   embeddingDimensions: 384,
 
-  topK: num("TOP_K", 5),
+  topK: num("TOP_K", 8), // phase 3 eval: overlap 1 needs 8 for 20/20 evidence
   // Extra following lines per question+answer chunk (0 = plain pairs). Re-index after changing.
-  chunkOverlap: num("CHUNK_OVERLAP", 0),
+  chunkOverlap: num("CHUNK_OVERLAP", 1),
 
   // Hallucination-checker thresholds (calibrated in a later phase)
   checker: {
@@ -72,6 +73,7 @@ export const config = {
     maxOutputTokens: num("MAX_OUTPUT_TOKENS", 1024),
     maxRetries: num("MAX_RETRIES", 3),
     temperature: num("TEMPERATURE", 0.1),
+    timeoutMs: num("GENERATION_TIMEOUT_MS", 180000), // fail fast instead of hanging
     retryTemperatureStep: num("RETRY_TEMPERATURE_STEP", 0.15),
   },
 

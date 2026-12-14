@@ -11,12 +11,17 @@ import { config } from "./config.js";
 let pool: pg.Pool | undefined;
 
 export function getPool(): pg.Pool {
-  pool ??= new pg.Pool({
-    connectionString: config.databaseUrl, // Neon: add ?sslmode=require
-    max: 5,
-    // Teach this connection how to send/receive the "vector" type.
-    onConnect: async (client) => pgvector.registerTypes(client),
-  });
+  if (!pool) {
+    pool = new pg.Pool({
+      connectionString: config.databaseUrl, // Neon: add ?sslmode=require
+      max: 5,
+      // Teach this connection how to send/receive the "vector" type.
+      onConnect: async (client) => pgvector.registerTypes(client),
+    });
+    // An idle connection can drop (e.g. the database restarts). Without this listener Node
+    // crashes with a huge dump; with it, the next query fails with a normal, catchable error.
+    pool.on("error", (err) => console.error(`Database connection lost: ${err.message}`));
+  }
   return pool;
 }
 
