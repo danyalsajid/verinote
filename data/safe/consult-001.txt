@@ -1,0 +1,27 @@
+PATIENT_ID: P001
+PATIENT_NAME: [PERSON_1]
+DATE: 2026-02-10
+TYPE: face-to-face
+---
+DOCTOR: Good morning. Can I just confirm your full name and date of birth?
+PATIENT: [PERSON_1], [DATE_OF_BIRTH_1].
+DOCTOR: Thank you. And your NHS number and the best phone number for you?
+PATIENT: NHS number [NHS_NUMBER_1], and my mobile is [PHONE_1].
+DOCTOR: And are you still at the same address?
+PATIENT: Yes, [ADDRESS_1], [LOCATION_1], [POSTCODE_1].
+DOCTOR: Lovely. You're here about your blood pressure readings from the pharmacy?
+PATIENT: Yes, they were around 160 over 95 three times last month.
+DOCTOR: Any headaches, chest pain or changes in your vision?
+PATIENT: Some mild headaches in the mornings, maybe twice a week. No chest pain.
+DOCTOR: Do you have any allergies to medicines?
+PATIENT: Penicillin. It gave me a bad rash and swelling years ago.
+DOCTOR: I'll make sure that's recorded. Any family history of heart problems?
+PATIENT: My brother [PERSON_2] had a heart attack at 62.
+DOCTOR: I've checked your blood pressure today and it's 158 over 94.
+PATIENT: So still high then.
+DOCTOR: Yes. I'd like to start amlodipine 5 milligrams once a day. I'll prescribe 28 days to begin with.
+PATIENT: Are there side effects?
+DOCTOR: Some people get ankle swelling or flushing. Let us know if that happens.
+PATIENT: Okay. And should I keep checking at home?
+DOCTOR: Yes, please check twice a day for a week before your review in four weeks.
+PATIENT: I'll do that. Thank you.

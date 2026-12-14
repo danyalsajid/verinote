@@ -1,0 +1,29 @@
+PATIENT_ID: P002
+PATIENT_NAME: [PERSON_1]
+DATE: 2026-03-03
+TYPE: face-to-face
+---
+DOCTOR: Hi, come in. Can I confirm your name and date of birth?
+PATIENT: [PERSON_1], [DATE_OF_BIRTH_1].
+DOCTOR: And your NHS number, please?
+PATIENT: It's [NHS_NUMBER_1].
+DOCTOR: Is your phone number still [PHONE_1]?
+PATIENT: Yes, that's right.
+DOCTOR: And your address is [ADDRESS_1], [LOCATION_1], [POSTCODE_1]?
+PATIENT: Yes.
+DOCTOR: What brings you in today?
+PATIENT: My right knee has been sore for three weeks, since I started training for a half marathon.
+DOCTOR: Is it painful going down stairs?
+PATIENT: Yes, and after runs longer than 5 miles.
+DOCTOR: Any swelling, locking or giving way?
+PATIENT: A little swelling, no locking.
+DOCTOR: Any allergies to medicines?
+PATIENT: None that I know of.
+DOCTOR: On examination there's tenderness around the kneecap, full range of movement, and the ligaments feel stable.
+PATIENT: Is it serious?
+DOCTOR: It looks like an overuse problem around the kneecap. I'd suggest resting from running for two weeks.
+PATIENT: Can I take something for the pain?
+DOCTOR: I'll prescribe naproxen 500 milligrams twice a day with food for 7 days, with omeprazole 20 milligrams once a day to protect your stomach.
+PATIENT: Thanks. My wife [PERSON_2] says I should see a physio too.
+DOCTOR: That's a good idea. I'll refer you to physiotherapy.
+PATIENT: Great, thank you.

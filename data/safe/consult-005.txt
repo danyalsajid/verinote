@@ -1,0 +1,21 @@
+PATIENT_ID: P002
+PATIENT_NAME: [PERSON_1]
+DATE: 2026-04-07
+TYPE: face-to-face
+---
+DOCTOR: Hello again. Can you confirm your name and date of birth?
+PATIENT: [PERSON_1], [DATE_OF_BIRTH_2].
+DOCTOR: How's the knee?
+PATIENT: Much better. The pain is about 2 out of 10 now.
+DOCTOR: Did the naproxen help?
+PATIENT: Yes, but it upset my stomach a bit on day four, even with the omeprazole.
+DOCTOR: Did you finish the course?
+PATIENT: I stopped after five days.
+DOCTOR: That's fine. Have you seen the physiotherapist?
+PATIENT: Yes, twice. They gave me exercises for my thigh muscles.
+DOCTOR: On examination the tenderness has mostly gone and there's no swelling.
+PATIENT: When can I start running again?
+DOCTOR: Start with short runs of 2 miles and build up by about 10 percent a week.
+PATIENT: And if it hurts again?
+DOCTOR: Use paracetamol rather than naproxen, given your stomach upset, and book an appointment.
+PATIENT: Okay, thanks.

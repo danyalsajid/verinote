@@ -1,0 +1,23 @@
+PATIENT_ID: P001
+PATIENT_NAME: [PERSON_1]
+DATE: 2026-03-12
+TYPE: face-to-face
+---
+DOCTOR: Hello again. Can you confirm your name and date of birth for me?
+PATIENT: [PERSON_1], [DATE_OF_BIRTH_2].
+DOCTOR: Thanks. How have you been getting on with the amlodipine?
+PATIENT: Fine mostly, but my ankles have been a bit puffy in the evenings.
+DOCTOR: How long has that been going on?
+PATIENT: About ten days now.
+DOCTOR: Did you bring your home readings?
+PATIENT: Yes, the average was about 138 over 84.
+DOCTOR: That's a good improvement. Have the morning headaches settled?
+PATIENT: Yes, I haven't had one for two weeks.
+DOCTOR: I've examined your ankles and there's mild swelling but no pitting above the ankle.
+PATIENT: Is that something to worry about?
+DOCTOR: It's a common side effect. We'll keep the dose at 5 milligrams and see if it settles.
+PATIENT: Okay, and do I need any tests?
+DOCTOR: Yes, I'd like a blood test for kidney function and cholesterol.
+PATIENT: Can I do that next week?
+DOCTOR: Yes, book it at reception. I'll issue a further 56 days of amlodipine.
+PATIENT: Thank you, doctor.
