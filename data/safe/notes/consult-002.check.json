@@ -1,0 +1,63 @@
+{
+  "points": [
+    {
+      "section": "subjective",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.8519183712468125,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    },
+    {
+      "section": "objective",
+      "index": 0,
+      "status": "check",
+      "similarity": 0.7190779659370597,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": "unsupported",
+      "reasons": [
+        "borderline similarity (0.72)",
+        "judge: unsupported"
+      ]
+    },
+    {
+      "section": "assessment",
+      "index": 0,
+      "status": "check",
+      "similarity": 0.5123297155928956,
+      "missingNumbers": [],
+      "betterMatch": 11,
+      "judge": "unsupported",
+      "reasons": [
+        "better match: line 11",
+        "borderline similarity (0.51)",
+        "judge: unsupported"
+      ]
+    },
+    {
+      "section": "plan",
+      "index": 0,
+      "status": "check",
+      "similarity": 0.5476553154496494,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": "unsupported",
+      "reasons": [
+        "borderline similarity (0.55)",
+        "judge: unsupported"
+      ]
+    }
+  ],
+  "completeness": [
+    {
+      "topic": "regular medications",
+      "mentionedOnLines": [
+        3
+      ],
+      "captured": true
+    }
+  ]
+}

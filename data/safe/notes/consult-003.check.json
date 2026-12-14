@@ -1,0 +1,50 @@
+{
+  "points": [
+    {
+      "section": "subjective",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.9479736391013662,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": null,
+      "reasons": []
+    },
+    {
+      "section": "plan",
+      "index": 0,
+      "status": "supported",
+      "similarity": 0.7054289562081457,
+      "missingNumbers": [],
+      "betterMatch": null,
+      "judge": "supported",
+      "reasons": [
+        "borderline similarity (0.71)",
+        "judge: supported"
+      ]
+    }
+  ],
+  "completeness": [
+    {
+      "topic": "allergies",
+      "mentionedOnLines": [
+        13
+      ],
+      "captured": true
+    },
+    {
+      "topic": "regular medications",
+      "mentionedOnLines": [
+        14
+      ],
+      "captured": false
+    },
+    {
+      "topic": "safety-netting advice",
+      "mentionedOnLines": [
+        17
+      ],
+      "captured": false
+    }
+  ]
+}

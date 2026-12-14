@@ -63,10 +63,15 @@ export const config = {
   // Extra following lines per question+answer chunk (0 = plain pairs). Re-index after changing.
   chunkOverlap: num("CHUNK_OVERLAP", 1),
 
-  // Hallucination-checker thresholds (calibrated in a later phase)
+  // Hallucination checker. Similarity of a note point to its cited lines (0..1):
+  //   >= pass -> supported; < fail -> unsupported; in between -> ask the LLM judge.
+  // Calibrated by eval/calibrate-checker.ts (see its output for how these were chosen).
   checker: {
-    similarityPass: num("CHECK_SIMILARITY_PASS", 0.6),
-    similarityFail: num("CHECK_SIMILARITY_FAIL", 0.35),
+    similarityPass: num("CHECK_SIMILARITY_PASS", 0.73),
+    similarityFail: num("CHECK_SIMILARITY_FAIL", 0.37),
+    // Suggest "better match: line N" when another line beats the cited ones by this much.
+    betterMatchMargin: num("CHECK_BETTER_MATCH_MARGIN", 0.05),
+    useJudge: text("CHECK_USE_JUDGE", "true") === "true",
   },
 
   generation: {

@@ -1,0 +1,39 @@
+{
+  "consult_id": "consult-005",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "note": {
+    "subjective": [
+      {
+        "text": "Much better. Pain is about 2 out of 10 now.",
+        "lines": [
+          4
+        ]
+      }
+    ],
+    "objective": [
+      {
+        "text": "Tenderness has mostly gone. No swelling.",
+        "lines": [
+          11
+        ]
+      }
+    ],
+    "assessment": [
+      {
+        "text": "Clinician's impression: knee pain improved with naproxen and physiotherapy.",
+        "lines": [
+          15
+        ]
+      }
+    ],
+    "plan": [
+      {
+        "text": "Finish naproxen course.",
+        "lines": [
+          7
+        ]
+      }
+    ]
+  }
+}

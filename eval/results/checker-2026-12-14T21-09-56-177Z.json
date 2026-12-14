@@ -1,0 +1,32 @@
+{
+  "timestamp": "2026-12-14T21:09:56.177Z",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "embedding_model": "Xenova/all-MiniLM-L6-v2",
+  "thresholds": {
+    "pass": 0.73,
+    "fail": 0.37
+  },
+  "report": {
+    "calibration (001-003)": {
+      "points": 31,
+      "unsupported": 17,
+      "flagged": 17,
+      "flagged_hard": 16,
+      "false_alarms": 3,
+      "judge_calls": 8,
+      "hint_correct": 6,
+      "wrong_line_points": 9
+    },
+    "confirmation (004-006)": {
+      "points": 31,
+      "unsupported": 13,
+      "flagged": 13,
+      "flagged_hard": 11,
+      "false_alarms": 2,
+      "judge_calls": 8,
+      "hint_correct": 8,
+      "wrong_line_points": 9
+    }
+  }
+}

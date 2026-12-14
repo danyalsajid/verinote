@@ -1,0 +1,25 @@
+{
+  "consult_id": "consult-003",
+  "provider": "ollama",
+  "model": "llama3.2",
+  "note": {
+    "subjective": [
+      {
+        "text": "Cough for about six days, bringing up green phlegm.",
+        "lines": [
+          6
+        ]
+      }
+    ],
+    "objective": [],
+    "assessment": [],
+    "plan": [
+      {
+        "text": "Doxycycline 100mg, 2 on first day, 1 a day for 5 days.",
+        "lines": [
+          13
+        ]
+      }
+    ]
+  }
+}
